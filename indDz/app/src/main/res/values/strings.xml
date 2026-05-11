@@ -1,0 +1,9 @@
+<resources>
+    <string name="variant">Вариант 10</string>
+    <string name="dalee">Далее</string>
+    <string name="vvedite">Введите цвет</string>
+    <string name="dalee2">Перейти на следующуй экран</string>
+    <string name="vubor1">Выберите любой из предложенных (напишите с маленькой буквы):</string>
+    <string name="naz">Назад</string>
+    <string name="vubor2">Лимонный,голубой,серый</string>
+</resources>
